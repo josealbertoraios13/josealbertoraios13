@@ -17,11 +17,7 @@
 
 ## 📊 Estatísticas do GitHub
 
----
-
-[![GitHubCard](https://githubcard.com/josealbertoraios13.svg)](https://githubcard.com/josealbertoraios13/card?utm_source=github&utm_medium=readme)
-
----
+[![josealbertoraios13's GitHubCard](https://githubcard.com/josealbertoraios13.svg?d=UEaXqn2sT3fw)](https://githubcard.com/josealbertoraios13/card?utm_source=github&utm_medium=readme)
 
 ## 💻 Linguagens principais
 
