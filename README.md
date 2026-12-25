@@ -17,7 +17,7 @@
 
 ## 📊 Estatísticas do GitHub
 
-![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=josealbertoraios13&layout=compact&theme=dark)
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=josealbertoraios13&theme=dark)
 
 ## 💻 Linguagens principais
 
