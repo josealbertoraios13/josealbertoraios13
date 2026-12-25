@@ -17,7 +17,7 @@
 
 ## 📊 Estatísticas do GitHub
 
-[![josealbertoraios13's GitHubCard](https://githubcard.com/josealbertoraios13.svg?d=UEaXqn2sT3fw)](https://githubcard.com/josealbertoraios13/card?utm_source=github&utm_medium=readme)
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=josealbertoraios13&layout=compact&theme=dark)
 
 ## 💻 Linguagens principais
 
